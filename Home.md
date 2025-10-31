@@ -1,9 +1,10 @@
 # 🌟 Manual de Convivencia – Equipo de Alto Desempeño
----
 
 ## 📚 Tabla de Contenido
-1. [🎯 Propósito del Manual](#-propósitos-y-valores-esenciales
-3. [📌 Establecimiento de Metas Compartidas](#-establecimiento-de-metas-compartidasilidad](#-� Proceso para Resolución de Conflictos](#-proceso-para-resolución-de-confmecanismos-de-seguimientoal
+- #propósito-del-manual
+- #principios-y-valores-esenciales
+- [Establecimiento de Metas Compartidas](#estable de Comunicación y Responsabilidad](#normas-de-comunicación-y de Conflictos](#proceso-para-resolución-de-conf
+## 🎯 Propósito del Manual
 > **Objetivo:** Crear un entorno de confianza, responsabilidad y excelencia que potencie el rendimiento colectivo.
 
 ---
@@ -59,9 +60,3 @@
 - **Revisión mensual:** Ajustar normas según resultados.  
 
 > 🛠 **Herramientas sugeridas:** OneNote, SharePoint, Notion.
-
----
-
-### 🌐 Navegación rápida
-[⬆ Volver al inicio](#-manual-de-convivenciampeño
-``
